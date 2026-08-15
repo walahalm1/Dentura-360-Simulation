@@ -1,0 +1,335 @@
+{
+  "assessments": [
+    {
+      "title": "Dental Hygiene Assessment - Basic Level",
+      "description": "A comprehensive assessment covering basic dental hygiene practices and procedures",
+      "category": "Dental Hygiene",
+      "difficulty": "easy",
+      "timeLimit": 30,
+      "maxAttempts": 3,
+      "passingScore": 70,
+      "showResults": "after_completion",
+      "allowReview": true,
+      "adaptiveEnabled": false,
+      "adaptiveDifficultyAdjustment": false,
+      "adaptivePersonalizedFeedback": false,
+      "adaptiveSequencing": false,
+      "availableFrom": "2024-01-01T00:00:00Z",
+      "dueDate": "2024-12-31T23:59:59Z",
+      "tags": ["dental", "hygiene", "basic", "assessment"],
+      "status": "published",
+      "type": "simulation",
+      "scenarios": [
+        {
+          "title": "Patient Oral Examination",
+          "description": "Perform a comprehensive oral examination on a patient",
+          "category": "Examination",
+          "difficulty": "easy",
+          "type": "360-image",
+          "estimatedDuration": 15,
+          "totalPoints": 100,
+          "tags": ["examination", "oral", "patient"],
+          "isPublished": true,
+          "mediaUrl": "/360-assets/patient-oral-exam.jpg",
+          "hotspots": [
+            {
+              "title": "Check for cavities",
+              "content": "Look for signs of tooth decay and cavities",
+              "type": "info",
+              "position": {
+                "yaw": 0,
+                "pitch": 0
+              },
+              "points": 20,
+              "pictureUrl": "/images/cavity-example.jpg"
+            },
+            {
+              "title": "Gum health assessment",
+              "content": "Examine the gums for signs of inflammation or disease",
+              "type": "choice",
+              "position": {
+                "yaw": 45,
+                "pitch": -10
+              },
+              "points": 30,
+              "choices": [
+                {
+                  "text": "Gums appear healthy",
+                  "correct": true,
+                  "explanation": "Correct! Healthy gums should be pink and firm."
+                },
+                {
+                  "text": "Gums are red and swollen",
+                  "correct": false,
+                  "explanation": "Red and swollen gums may indicate gingivitis."
+                },
+                {
+                  "text": "Gums are bleeding",
+                  "correct": false,
+                  "explanation": "Bleeding gums are a sign of gum disease."
+                }
+              ]
+            },
+            {
+              "title": "Tooth alignment check",
+              "content": "Assess the alignment and positioning of teeth",
+              "type": "interaction",
+              "position": {
+                "yaw": -30,
+                "pitch": 15
+              },
+              "points": 25
+            }
+          ]
+        },
+        {
+          "title": "Dental Cleaning Procedure",
+          "description": "Demonstrate proper dental cleaning techniques",
+          "category": "Cleaning",
+          "difficulty": "medium",
+          "type": "360-video",
+          "estimatedDuration": 20,
+          "totalPoints": 150,
+          "tags": ["cleaning", "procedure", "technique"],
+          "isPublished": true,
+          "mediaUrl": "/360-assets/dental-cleaning-video.mp4",
+          "hotspots": [
+            {
+              "title": "Select appropriate tools",
+              "content": "Choose the right dental cleaning tools for the procedure",
+              "type": "choice",
+              "position": {
+                "yaw": 0,
+                "pitch": 0
+              },
+              "points": 40,
+              "choices": [
+                {
+                  "text": "Scaler and curette",
+                  "correct": true,
+                  "explanation": "Correct! These are the primary tools for dental cleaning."
+                },
+                {
+                  "text": "Toothbrush only",
+                  "correct": false,
+                  "explanation": "A toothbrush alone is not sufficient for professional cleaning."
+                },
+                {
+                  "text": "Dental floss only",
+                  "correct": false,
+                  "explanation": "Dental floss is important but not the only tool needed."
+                }
+              ]
+            },
+            {
+              "title": "Proper technique demonstration",
+              "content": "Show the correct technique for using dental instruments",
+              "type": "interaction",
+              "position": {
+                "yaw": 60,
+                "pitch": -20
+              },
+              "points": 50
+            },
+            {
+              "title": "Patient comfort measures",
+              "content": "Ensure patient comfort during the procedure",
+              "type": "info",
+              "position": {
+                "yaw": -45,
+                "pitch": 10
+              },
+              "points": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Advanced Periodontal Assessment",
+      "description": "Advanced assessment for periodontal disease detection and treatment",
+      "category": "Periodontics",
+      "difficulty": "hard",
+      "timeLimit": 45,
+      "maxAttempts": 2,
+      "passingScore": 80,
+      "showResults": "immediately",
+      "allowReview": true,
+      "adaptiveEnabled": true,
+      "adaptiveDifficultyAdjustment": true,
+      "adaptivePersonalizedFeedback": true,
+      "adaptiveSequencing": true,
+      "availableFrom": "2024-02-01T00:00:00Z",
+      "dueDate": "2024-11-30T23:59:59Z",
+      "tags": ["periodontal", "advanced", "disease", "treatment"],
+      "status": "published",
+      "type": "mixed",
+      "scenarios": [
+        {
+          "title": "Periodontal Pocket Measurement",
+          "description": "Measure and assess periodontal pockets accurately",
+          "category": "Measurement",
+          "difficulty": "hard",
+          "type": "360-image",
+          "estimatedDuration": 25,
+          "totalPoints": 200,
+          "tags": ["periodontal", "measurement", "pockets"],
+          "isPublished": true,
+          "mediaUrl": "/360-assets/periodontal-pockets.jpg",
+          "hotspots": [
+            {
+              "title": "Probe placement",
+              "content": "Position the periodontal probe correctly",
+              "type": "choice",
+              "position": {
+                "yaw": 0,
+                "pitch": 0
+              },
+              "points": 60,
+              "choices": [
+                {
+                  "text": "Parallel to tooth surface",
+                  "correct": true,
+                  "explanation": "Correct! The probe should be parallel to the tooth surface."
+                },
+                {
+                  "text": "Perpendicular to tooth surface",
+                  "correct": false,
+                  "explanation": "Incorrect. This would not provide accurate measurements."
+                },
+                {
+                  "text": "At a 45-degree angle",
+                  "correct": false,
+                  "explanation": "This angle is not standard for pocket measurement."
+                }
+              ]
+            },
+            {
+              "title": "Depth measurement",
+              "content": "Accurately measure the pocket depth",
+              "type": "interaction",
+              "position": {
+                "yaw": 30,
+                "pitch": -15
+              },
+              "points": 80
+            },
+            {
+              "title": "Bleeding assessment",
+              "content": "Assess for bleeding on probing",
+              "type": "choice",
+              "position": {
+                "yaw": -30,
+                "pitch": 20
+              },
+              "points": 60,
+              "choices": [
+                {
+                  "text": "No bleeding",
+                  "correct": true,
+                  "explanation": "No bleeding indicates healthy tissue."
+                },
+                {
+                  "text": "Slight bleeding",
+                  "correct": false,
+                  "explanation": "Bleeding indicates inflammation."
+                },
+                {
+                  "text": "Heavy bleeding",
+                  "correct": false,
+                  "explanation": "Heavy bleeding indicates severe inflammation."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "title": "Emergency Dental Procedure",
+      "description": "Handle a dental emergency situation",
+      "category": "Emergency",
+      "difficulty": "hard",
+      "type": "360-video",
+      "estimatedDuration": 30,
+      "totalPoints": 250,
+      "tags": ["emergency", "procedure", "urgent"],
+      "isPublished": true,
+      "mediaUrl": "/360-assets/emergency-dental-procedure.mp4",
+      "hotspots": [
+        {
+          "title": "Initial assessment",
+          "content": "Quickly assess the patient's condition",
+          "type": "interaction",
+          "position": {
+            "yaw": 0,
+            "pitch": 0
+          },
+          "points": 80
+        },
+        {
+          "title": "Pain management",
+          "content": "Provide immediate pain relief",
+          "type": "choice",
+          "position": {
+            "yaw": 45,
+            "pitch": -10
+          },
+          "points": 70,
+          "choices": [
+            {
+              "text": "Administer local anesthetic",
+              "correct": true,
+              "explanation": "Correct! Local anesthetic provides immediate pain relief."
+            },
+            {
+              "text": "Give oral pain medication",
+              "correct": false,
+              "explanation": "Oral medication takes time to work and may not be sufficient."
+            },
+            {
+              "text": "Apply ice pack",
+              "correct": false,
+              "explanation": "Ice may help but won't provide immediate relief for severe pain."
+            }
+          ]
+        },
+        {
+          "title": "Emergency treatment",
+          "content": "Perform the necessary emergency treatment",
+          "type": "interaction",
+          "position": {
+            "yaw": -30,
+            "pitch": 15
+          },
+          "points": 100
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "instructor1@dentura.com",
+      "firstName": "Dr. Sarah",
+      "lastName": "Johnson",
+      "role": "instructor",
+      "password": "SecurePass123!"
+    },
+    {
+      "email": "student1@dentura.com",
+      "firstName": "John",
+      "lastName": "Smith",
+      "role": "student",
+      "password": "StudentPass123!"
+    },
+    {
+      "email": "admin@dentura.com",
+      "firstName": "Admin",
+      "lastName": "User",
+      "role": "admin",
+      "password": "AdminPass123!"
+    }
+  ]
+}
